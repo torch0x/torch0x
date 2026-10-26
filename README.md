@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Stanislav Torchinskiy 👋
 
-<!--
-**torch0x/torch0x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student at **Nazarbayev University** focused on **Web3 protocol engineering**, **EVM architecture**, and **smart contract security**.
 
-Here are some ideas to get you started:
+- **Currently exploring:** EVM storage layouts, opcode-level gas optimization, and smart contract vulnerability analysis (Foundry).
+- **Interests:** Protocol design, on-chain mechanics, autonomous AI-agent workflows on EVM.
+- **Location:** Astana, Kazakhstan
+- **Reach out:** [Twitter/X](https://x.com/torch0x) • [LinkedIn](www.linkedin.com/in/stanislav-torchinskiy-82ab05382) • [Telegram](https://t.me/wannaglow)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Technical Stack
+
+- **Smart Contracts & Web3:** Solidity, Foundry, Hardhat, EVM Internals, Gas Golfing
+- **Languages:** Python, C/C++, JavaScript / TypeScript, SQL
+- **Core CS:** Data Structures & Algorithms, Systems Architecture, Cryptography primitives (Hashes, Merkle trees, ECDSA)
+- **Tools:** Git, Linux, Bash
